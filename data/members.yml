@@ -312,8 +312,7 @@
   openalex: A5041628463
   website: https://guzsvinecz.com/
   university_url: https://zek.uni-pannon.hu/hu/rolunk-2/munkatarsak.html
-  # served from the member's own website at his request; replace with /assets/img/people/tibor-guzsvinecz.jpg once a local copy is added
-  photo: https://guzsvinecz.com/GT.jpg
+  photo: /assets/img/people/tibor-guzsvinecz.jpg
   photo_source: "https://guzsvinecz.com/GT.jpg"
   lines: [minds, education, industry]
   bio: "Works on virtual and augmented reality, human–computer interaction and user experience, including educational games, gamification and spatial cognition."
@@ -717,3 +716,21 @@
   photo_source: "https://pmi.htk.uni-pannon.hu/images/2024/01/10/img_9427_pp.jpg"
   lines: [minds, education, industry]
   bio: "Cognitive psychologist working on reading, orthographic learning and language development; contributes a cognitive psychology perspective to the network."
+
+- id: zsuzsa-darida
+  given: Zsuzsa
+  family: Darida
+  position: Senior Lecturer
+  faculty: Faculty of Business and Economics
+  unit: Institute of Management
+  department: Department of Management
+  campus: Veszprém
+  email: {user: darida.zsuzsa, domain: gtk.uni-pannon.hu}
+  orcid: 0000-0002-8528-7375
+  scholar: AFYAAKoAAAAJ
+  openalex: A5107532793
+  university_url: https://www.gtk.uni-pannon.hu/hu/darida-zsuzsa/
+  photo: /assets/img/people/zsuzsa-darida.jpg
+  photo_source: "https://www.gtk.uni-pannon.hu/wp-content/uploads/2021/11/Dr.-Darida-Zsuzsa-e1627909089423.jpg"
+  lines: [minds, organizations]
+  bio: "Studies human behaviour, self-knowledge, social competencies and group dynamics, drawing on her practice as a social-therapy group therapist and HR professional; her AI research asks how interactions with AI reshape relationships, empathy, self-disclosure and conflict management, including in romantic partnerships."
